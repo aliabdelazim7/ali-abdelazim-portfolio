@@ -2,6 +2,12 @@
 
 A modern, responsive portfolio website built with React, showcasing professional web development skills and projects.
 
+## 🌐 Live Demo
+
+**🎯 [View Live Portfolio](https://ali-abdelazim-portfolio.netlify.app/)**
+
+---
+
 ## ✨ Features
 
 - **🎯 Responsive Design** - Optimized for all screen sizes (320px to 4K+)

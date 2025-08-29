@@ -1,7 +1,8 @@
 {
   "name": "ali-abdelazim-portfolio",
   "version": "1.0.0",
-  "description": "Ali Abdelazim - Full-Stack Developer Portfolio",
+  "description": "Ali Abdelazim - Full-Stack Developer Portfolio | Live Demo: https://ali-abdelazim-portfolio.netlify.app/",
+  "homepage": "https://ali-abdelazim-portfolio.netlify.app/",
   "type": "module",
   "scripts": {
     "dev": "vite",
