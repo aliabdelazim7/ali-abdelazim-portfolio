@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ali Abdelazim - Full-Stack Developer</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/sonner@1.5.0/dist/sonner.css"
+    />
+    <meta
+      name="description"
+      content="Ali Abdelazim – Full‑Stack Developer crafting fast, scalable web apps with React, Node.js, and modern tooling."
+    />
+    <meta
+      name="keywords"
+      content="Full-Stack Developer, React, Node.js, JavaScript, Web Development, Frontend, Backend, Portfolio"
+    />
+    <meta name="author" content="Ali Abdelazim" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://aliabdelazim.com/" />
+    <meta property="og:title" content="Ali Abdelazim - Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full-Stack Developer crafting fast, scalable web apps with React, Node.js, and modern tooling."
+    />
+    <meta property="og:image" content="https://aliabdelazim.com/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://aliabdelazim.com/" />
+    <meta
+      property="twitter:title"
+      content="Ali Abdelazim - Full-Stack Developer"
+    />
+    <meta
+      property="twitter:description"
+      content="Full-Stack Developer crafting fast, scalable web apps with React, Node.js, and modern tooling."
+    />
+    <meta
+      property="twitter:image"
+      content="https://aliabdelazim.com/og-image.jpg"
+    />
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#8b5cf6" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Ali Abdelazim" />
+
+    <script>
+      // Force dark mode on page load
+      if (
+        localStorage.theme === "light" ||
+        (!("theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: light)").matches)
+      ) {
+        localStorage.theme = "dark";
+      }
+      document.documentElement.classList.add("dark");
+
+      // Register service worker for PWA
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("/sw.js")
+            .then((registration) => {
+              console.log("SW registered: ", registration);
+            })
+            .catch((registrationError) => {
+              console.log("SW registration failed: ", registrationError);
+            });
+        });
+      }
+    </script>
+  </head>
+  <body
+    class="dark:bg-gray-900 dark:text-white"
+    style="font-family: 'Inter', sans-serif"
+  >
+    <div id="root"></div>
+    <script type="module" src="./main.jsx"></script>
+  </body>
+</html>

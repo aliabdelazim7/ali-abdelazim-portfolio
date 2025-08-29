@@ -1,0 +1,25 @@
+{
+  "name": "ali-abdelazim-portfolio",
+  "version": "1.0.0",
+  "description": "Ali Abdelazim - Full-Stack Developer Portfolio",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "keywords": ["portfolio", "react", "developer", "fullstack", "web"],
+  "author": "Ali Abdelazim",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "vite": "^7.1.3"
+  },
+  "dependencies": {
+    "framer-motion": "^10.18.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sonner": "^1.5.0"
+  }
+}
